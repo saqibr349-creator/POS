@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskMate - Boost Your Productivity</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #1e1e2f; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; }
+    section { padding: 40px; text-align: center; }
+    .features { display: flex; justify-content: space-around; flex-wrap: wrap; }
+    .feature { width: 300px; margin: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+    footer { background: #1e1e2f; color: white; text-align: center; padding: 20px; }
+    .btn { background: #4CAF50; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>TaskMate</h1>
+    <p>Your smart productivity companion</p>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Welcome to TaskMate</h2>
+    <p>Organize your life, track your tasks, and stay productive with TaskMate.</p>
+    <a href="#download" class="btn">Download Now</a>
+  </section>
+
+  <section id="features">
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Task Tracking</h3>
+        <p>Manage tasks with ease and never miss a deadline.</p>
+      </div>
+      <div class="feature">
+        <h3>Reminders</h3>
+        <p>Get notified before important tasks are due.</p>
+      </div>
+      <div class="feature">
+        <h3>Analytics</h3>
+        <p>View your productivity trends over time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <p><strong>Free:</strong> Basic features for personal use</p>
+    <p><strong>Pro ($9/month):</strong> Advanced features & analytics</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@taskmate.com</p>
+    <p>Twitter: @taskmateapp</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TaskMate. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
